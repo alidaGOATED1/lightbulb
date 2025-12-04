@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bulb On/Off </title>
+  <style>
+    body {
+      text-align: center;
+      font-family: Arial, sans-serif;
+      background-color: #111;
+      color: white;
+    }
+
+    h1 {
+      margin-top: 30px;
+    }
+
+    img {
+      width: 200px;
+      margin-top: 30px;
+      transition: transform 0.3s ease;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      background-color: black;
+      border: none;
+      border-radius: 10px;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #867eff;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <h1>Light Control</h1>
+  <img id="bulb" src=" https://www.w3schools.com/js/pic_bulbon.gif">
+  <br>
+  <button onclick="on()">Turn On</button>
+  <button onclick="off()">Turn Off</button>
+
+  <script src="static/script.js"></script>
+</body>
+</html>
